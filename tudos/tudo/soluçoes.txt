@@ -1,0 +1,10 @@
+calc – Abre a calculadora do Windows.
+notepad – Abre o Bloco de Notas.
+explorer – Abre o Explorador de Arquivos.
+control – Abre o Painel de Controle.
+mspaint – Abre o Paint.
+write – Abre o WordPad.
+taskmgr – Abre o Gerenciador de Tarefas.
+eventvwr – Abre o Visualizador de Eventos.
+services.msc – Abre o console de serviços.
+cmd /k – Abre uma nova janela do CMD mantendo o comando.

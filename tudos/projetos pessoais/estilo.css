@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #0a001a, #1a0033, #000);
+    color: #444;
+    width: 80%;
+    margin: 0 auto;
+    padding: 2% 0;
+    line-height: 1.5;
+}
+section {
+    border: solid 3px red;
+    display: flex;
+    gap: 20px;
+    padding: 19% 0;
+    width: 100%;
+}
+.FichaDeAventura{
+    border-radius: 5%;
+    flex: 1;
+    border: 1px solid #ccc;
+    padding: 5'% 0;
+}
+.EncontrosComPesadelos{
+    border-radius: 5%;
+    flex: 1;
+    border: 1px solid #ccc;
+    padding: 100px;
+}
+h1 {
+    color: rgb(140, 76, 8);
+    
+}

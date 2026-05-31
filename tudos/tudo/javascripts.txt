@@ -1,0 +1,12 @@
+JAVASCRIPTS
+
+var = variáveis
+prompt = pergunta ao ususario
+number = ver automaticamente se um numero e inteiro ou real
+alert = escreve na tela pro usuário ler
+.length = conta quantas letras tem um caracter
+.toUpperCase() = vai coloca a caracter em maiúsculo
+.toLowerCase() = vai coloca a caracter em minusculo
+document.write = gravar conteudo em um documento html
+writeln = pula linha
+<strong></strong> = deixa em negrito a frase
